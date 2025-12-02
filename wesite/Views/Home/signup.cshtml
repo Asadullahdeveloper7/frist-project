@@ -1,0 +1,107 @@
+﻿
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Furniture | Sign Up</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        :root {
+            --green: #3b5d50;
+            --yellow: #f9bf29;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            background: linear-gradient(rgba(47,79,79,0.85), rgba(47,79,79,0.85)), url("https://images.unsplash.com/photo-1615873968403-89e068629265");
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .card {
+            width: 380px;
+            background: #fff;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 30px 60px rgba(0,0,0,0.3);
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+            color: var(--yellow);
+            margin-bottom: 10px;
+        }
+
+        h2 {
+            color: var(--green);
+            margin-bottom: 20px;
+        }
+
+        input {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            margin-top: 15px;
+            border: none;
+            border-radius: 30px;
+            background: var(--green);
+            color: #fff;
+            font-size: 16px;
+        }
+
+        .text {
+            margin-top: 15px;
+            font-size: 14px;
+        }
+
+            .text a {
+                color: var(--yellow);
+                font-weight: bold;
+                text-decoration: none;
+            }
+    </style>
+</head>
+
+<body>
+
+    <div class="card">
+        <div class="logo">Furni.</div>
+        <h2>Create Account</h2>
+
+        <input type="text" placeholder="Full Name">
+        <input type="email" placeholder="Email">
+        <input type="password" placeholder="Password">
+
+        <button>Sign Up</button>
+
+        <div class="text">
+            Already have an account?
+            <a  asp-controller="Home" asp-action="login">Login</a>
+        </div>
+    </div>
+
+</body>
+</html>

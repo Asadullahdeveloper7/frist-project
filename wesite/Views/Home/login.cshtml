@@ -1,0 +1,121 @@
+﻿
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Furniture | Login</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        :root {
+            --green: #3b5d50;
+            --yellow: #f9bf29;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        /* ===== BACKGROUND IMAGE ===== */
+        body {
+            min-height: 100vh;
+            background: linear-gradient(rgba(59,93,80,0.85), rgba(59,93,80,0.85)), url("https://images.unsplash.com/photo-1600585154340-");
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        /* ===== CARD ===== */
+        .card {
+            width: 360px;
+            background: #fff;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 30px 60px rgba(0,0,0,0.3);
+        }
+
+        /* ===== LOGO ===== */
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+            color: var(--yellow);
+            margin-bottom: 10px;
+        }
+
+        /* ===== HEADING ===== */
+        h2 {
+            color: var(--green);
+            margin-bottom: 20px;
+        }
+
+        /* ===== INPUTS ===== */
+        input {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+        }
+
+        /* ===== BUTTON ===== */
+        button {
+            width: 100%;
+            padding: 12px;
+            margin-top: 15px;
+            border: none;
+            border-radius: 30px;
+            background: var(--green);
+            color: #fff;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+            button:hover {
+                opacity: 0.9;
+            }
+
+        /* ===== TEXT ===== */
+        .text {
+            margin-top: 15px;
+            font-size: 14px;
+        }
+
+            .text a {
+                color: var(--yellow);
+                font-weight: bold;
+                text-decoration: none;
+            }
+    </style>
+</head>
+
+<body>
+
+    <div class="card">
+        <div class="logo">Furni.</div>
+        <h2>Login</h2>
+
+        <input type="email" placeholder="Email">
+        <input type="password" placeholder="Password">
+
+        <button>Login</button>
+
+        <div class="text">
+            Don’t have an account?
+            <a asp-controller="Home" asp-action="signup">Sign Up</a>
+        </div>
+    </div>
+
+</body>
+</html>
+
